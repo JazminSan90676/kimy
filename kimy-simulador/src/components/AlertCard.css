@@ -1,0 +1,9 @@
+.alert-card {
+  background: #3a0ca3;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+}
+.alert-card h4 {
+  margin: 0 0 5px 0;
+}

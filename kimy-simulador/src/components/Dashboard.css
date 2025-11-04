@@ -1,0 +1,30 @@
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #252545;
+  padding: 10px 20px;
+}
+.status { display: flex; align-items: center; gap: 10px; }
+.dot {
+  width: 10px; height: 10px; border-radius: 50%;
+}
+.green { background: #52b788; }
+main {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  grid-gap: 20px;
+  padding: 20px;
+}
+.map-sim {
+  background: #333;
+  padding: 60px;
+  text-align: center;
+  border-radius: 8px;
+  font-size: 1.2rem;
+}
+.alerts, .sensors {
+  background: #2b2d42;
+  padding: 15px;
+  border-radius: 8px;
+}
